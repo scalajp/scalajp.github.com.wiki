@@ -7,6 +7,7 @@
 * giter8のテンプレート(.g8)作成方法
 * unfilteredとかその辺の何か
 * scalaz
+* akka documentation http://akka.io/docs/
 
 ## 翻訳してるよリスト
 

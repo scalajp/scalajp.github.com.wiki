@@ -8,6 +8,7 @@
 * unfilteredとかその辺の何か
 * scalaz
 * akka documentation http://akka.io/docs/
+* Type-Level Programming in Scala [yuroyoroさんが途中まで訳してたよ](http://dl.dropbox.com/u/261418/Japanese_Translations_of_Scala_Articles/ja/type_level_programming_in_scala/index.html)
 
 ## 翻訳してるよリスト
 

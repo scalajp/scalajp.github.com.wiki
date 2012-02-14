@@ -1,1 +1,0 @@
-Welcome to the scalajp.github.com wiki!

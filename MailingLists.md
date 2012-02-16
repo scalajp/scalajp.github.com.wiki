@@ -1,4 +1,4 @@
-
+# メーリングリスト
 * [sbt](http://groups.google.com/group/simple-build-tool)  a build tool for Scala
 * [casbah](http://groups.google.com/group/mongodb-casbah-users)  mongodb scala driver
 * [specs2](http://groups.google.com/group/specs2-users)  Software specifications for Scala

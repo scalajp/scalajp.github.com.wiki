@@ -1,4 +1,4 @@
-
+# フォローしておくと良いTwitterアカウント
 
 * [@implicit_ly](http://twitter.com/implicit_ly)   Scalaの色々なライブラリについての新しいVersionのRelease情報。http://implicit.ly/ というScalaに関するサイトの更新情報
 * [@ScalaIDE](http://twitter.com/ScalaIDE)      Eclipse の Scala Plugin に関する更新情報

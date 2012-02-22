@@ -75,8 +75,9 @@ IntelliJ IDEA に JavaSDKのパスを指定
 
 1. メニューの「File」->「Other Settings」-> 「Template Project Structure...」 を選択
 2. 「Project Settings」 -> 「Project」 -> 「Project SDK」 の 「New」ボタンを押下
-3. インストール済みJDKのパスを選択
-4. 「OK」を押下
+3. プルダウンから「JSDK」を選択
+4. インストール済みJDKのパスを選択
+5. 「OK」を押下
 
 
 ***********************************************************

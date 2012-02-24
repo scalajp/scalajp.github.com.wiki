@@ -39,4 +39,5 @@
 * [@scalaxb](http://twitter.com/scalaxb) Scalaxbというライブラリ http://scalaxb.org/ https://github.com/eed3si9n/scalaxb
 * [@dailyscala](http://twitter.com/dailyscala) 
 * [@jorgescala](http://twitter.com/jorgescala) 
-* [@scalacareers](https://twitter.com/scalacareers) 
+* [@scalacareers](https://twitter.com/scalacareers)
+* [@PlayFrameworkHQ](https://twitter.com/PlayFrameworkHQ)

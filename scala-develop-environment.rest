@@ -170,7 +170,7 @@ IntelliJ IDEA に Scala Compiler を指定
 
 1. メニューの「File」-> 「Settings」を選択
 2. 「Project Settings」 -> 「Compiler」 -> 「Scala Compiler」を選択
-3. 「Compiler library」に ``sscala-2.9.1`` を指定
+3. 「Compiler library」に ``scala-2.9.1`` を指定
 4. 「OK」を押下
 
 

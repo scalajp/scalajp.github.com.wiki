@@ -58,7 +58,12 @@
 * https://github.com/xeno-by
 
 #### ScalaCollider = Scala + Sound Art
-* ScalaCollider(http://www.sciss.de/scalaCollider/index.html)
+* http://en.wikipedia.org/wiki/Hanns_Holger_Rutz
+  * 人名でぐぐってみたら、Wikipediaにヒットしたので、別人だろうと思ってたら同一人物だった…
+* http://www.sciss.de/texts/intro.html
+  * 作者のWebページ
+* http://www.sciss.de/scalaCollider/index.html
+
 #### Overview of Lift -- what's new in 2.4 and the road ahead
 * https://github.com/indrajitr
 * https://github.com/lift/framework

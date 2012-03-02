@@ -57,9 +57,8 @@
 * https://github.com/scalamacros/kepler
 * https://github.com/xeno-by
 
-#### ScalaCollider = Scala + Sound Ar
-*
-
+#### ScalaCollider = Scala + Sound Art
+* ScalaCollider(http://www.sciss.de/scalaCollider/index.html)
 #### Overview of Lift -- what's new in 2.4 and the road ahead
 * https://github.com/indrajitr
 * https://github.com/lift/framework

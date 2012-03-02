@@ -63,6 +63,7 @@
 * http://www.sciss.de/texts/intro.html
   * 作者のWebページ
 * http://www.sciss.de/scalaCollider/index.html
+* https://github.com/Sciss/ScalaCollider
 
 #### Overview of Lift -- what's new in 2.4 and the road ahead
 * https://github.com/indrajitr

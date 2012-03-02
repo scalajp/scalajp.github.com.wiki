@@ -97,80 +97,89 @@
 * https://github.com/scalaz/scalaz
 
 #### Binary Resilience
-*
-
+* https://twitter.com/#!/jsuereth
+* https://github.com/jsuereth
 
 #### Building a MUD with Scala and Akka 2.0 Actors
-*
+* 
 
 
 #### Concurrent Programming With Futures, Offers, and Brokers
-*
-
+* https://github.com/mariusaeriksen
+* https://twitter.com/#!/marius
+* http://monkey.org/~marius/
+* https://github.com/twitter/util
 
 #### Building Interactive Command-Line Applications with Tab Completion Parser Combinators
-*
-
+* https://github.com/harrah/xsbt
 
 #### Coding with style: The Scalastyle style checker
-*
-
+* https://github.com/matthewfarwell
+* https://github.com/scalastyle
 
 #### What the optimizer does to your code
-*
-
+* https://github.com/magarciaEPFL/
 
 #### How to map and fold over an HList in shapeless
-*
-
+* https://github.com/milessabin/shapeless
+* https://twitter.com/#!/milessabin/
 
 #### JavaScript as an Embedded DSL in Scala
-*
-
+* https://github.com/gkossakowski
+* https://twitter.com/#!/gkossakowski
 
 #### Remixing the Abstraction Compromise
-*
+* https://twitter.com/#!/n8han
+* https://github.com/n8han
 
 
 #### BlueEyes for High-Performance REST Services
-*
+* https://github.com/noelwelsh
+* https://github.com/jdegoes/blueeyes
 
 #### Generating code within a compiler plugin - how ScalaMock does it
-*
-
+* https://github.com/paulbutcher
+* https://github.com/paulbutcher/ScalaMock
+* http://scalamock.org/
 
 #### Inside the Sausage Factory: Scalac Internals
-*
+* https://twitter.com/#!/extempore2
+* https://github.com/paulp
 
 #### Hacking with Play 2.0 for fun and for profit
-*
+* https://twitter.com/#!/pk11
+* https://github.com/pk11/
 
 #### Fast Concatenation for Immutable Vectors
 *
 
 #### Testing Actors and FSMs in Akka
-*
+* https://github.com/rkuhn
+* https://twitter.com/#!/rolandkuhn
 
 #### An Inside look at Heroku through the lens of Scala
 *
 
 #### Scala in production at MindCandy, from the small to the large
-*
+* https://github.com/seanparsons
+* 
 
 
 #### Making games and solving puzzles in Scala
-*
-
+* https://github.com/shadajg
+* http://togetter.com/li/184364
 
 #### CnC-Scala: a Declarative Approach to Multicore Parallelism
 *
-
 
 #### JavaFX and Scala - Like Milk and Cookies
 *
 
 #### A Scalable Language for a Scalable Web
-*
+* https://twitter.com/#!/timperrett
+* https://github.com/timperrett
 
 #### The Future I was Promised
-*
+* https://twitter.com/#!/viktorklang
+* https://github.com/viktorklang
+* http://docs.scala-lang.org/sips/pending/futures-promises.html

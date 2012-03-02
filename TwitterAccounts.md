@@ -42,3 +42,4 @@
 * [@scalacareers](https://twitter.com/scalacareers)
 * [@PlayFrameworkHQ](https://twitter.com/PlayFrameworkHQ)
 * [@lift_co](https://twitter.com/lift_co) Commercial support for the Lift Web Framework
+* [@hatenascala](https://twitter.com/hatenascala)

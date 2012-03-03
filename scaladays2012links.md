@@ -10,11 +10,10 @@
 * https://wiki.rice.edu/confluence/display/HABANERO/Habanero-Scala
 
 #### ActorDroid - A distributed computing framework for mobile devices based on Scala actor
-
+* http://isi.hevs.ch/switzerland/pierre-andre-mudry.html (French)
 
 #### Research Hospital Data ETL with DataExpress
 * https://twitter.com/#!/aaronmasino
-* 
 
 #### Asymmetric Lenses in Scala
 * http://blog.tmorris.net/

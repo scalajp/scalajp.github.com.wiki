@@ -7,7 +7,7 @@
 * http://pat.keldysh.ru/~slesarenko/
 
 #### Habanero-Scala: Async-Finish Programming in Scala
-
+* https://wiki.rice.edu/confluence/display/HABANERO/Habanero-Scala
 
 #### ActorDroid - A distributed computing framework for mobile devices based on Scala actor
 
@@ -176,7 +176,7 @@
 * http://togetter.com/li/184364
 
 #### CnC-Scala: a Declarative Approach to Multicore Parallelism
-*
+* https://wiki.rice.edu/confluence/display/HABANERO/CnC-Scala
 
 #### JavaFX and Scala - Like Milk and Cookies
 *

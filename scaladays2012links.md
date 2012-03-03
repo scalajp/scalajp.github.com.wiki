@@ -177,7 +177,7 @@
 * https://wiki.rice.edu/confluence/display/HABANERO/CnC-Scala
 
 #### JavaFX and Scala - Like Milk and Cookies
-*
+* https://twitter.com/#!/steveonjava
 
 #### A Scalable Language for a Scalable Web
 * https://twitter.com/#!/timperrett

@@ -51,7 +51,7 @@
 * https://github.com/bwmcadams
 
 #### How we are using Scala, Redis and Twitter Storm to build a new sports betting platform
-*
+* http://skillsmatter.com/expert/scala/catherine-jung
 
 #### Project Kepler: Compile-Time Metaprogramming for Scala
 * https://twitter.com/#!/xeno_by

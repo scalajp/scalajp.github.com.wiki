@@ -163,12 +163,11 @@
 * https://twitter.com/#!/rolandkuhn
 
 #### An Inside look at Heroku through the lens of Scala
-*
+* https://twitter.com/#!/scottclasen
+* https://github.com/ticktock
 
 #### Scala in production at MindCandy, from the small to the large
 * https://github.com/seanparsons
-* 
-
 
 #### Making games and solving puzzles in Scala
 * https://github.com/shadajg

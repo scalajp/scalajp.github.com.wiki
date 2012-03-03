@@ -36,7 +36,7 @@
 * https://github.com/axel22
 
 #### IntelliJ IDEA Scala Plugin: strengths and weaknesses
-*
+* http://blog.jetbrains.com/scala/author/Alexander-Podkhalyuzin/
 
 #### Scala in production: benefits and drawbacks
 * https://twitter.com/#!/anneveling
@@ -44,7 +44,6 @@
 
 #### Pragmatic Testing Nirvana with ScalaTest, ScalaMock and SubCut
 * https://twitter.com/#!/bvenners
-
 
 #### Async & Non-Blocking Scala for Fun And Profit
 * https://twitter.com/#!/rit

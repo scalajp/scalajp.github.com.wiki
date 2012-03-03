@@ -7,6 +7,7 @@
 * sbt (plugin)のハマりポイントとかTipsとか
 * specsのチュートリアル
 * giter8のテンプレート(.g8)作成方法 => 既にある? http://blog.twiwt.org/e/f12c0f ちょっと古い & 全部訳してない?
+  * ^-- なるほど。ただ、作成方法の翻訳が中途半端なところで終わってるので、もうちと網羅的なのがあるといいかもですね。
 * unfilteredとかその辺の何か
 * scalaz
 * akka documentation http://akka.io/docs/

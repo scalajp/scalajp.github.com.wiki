@@ -13,11 +13,12 @@
 * akka documentation http://akka.io/docs/
 * Type-Level Programming in Scala [yuroyoroさんが途中まで訳してたよ](http://dl.dropbox.com/u/261418/Japanese_Translations_of_Scala_Articles/ja/type_level_programming_in_scala/index.html)
 * [ScalatestのUser Guide](http://www.scalatest.org/user_guide)
-* [Effective Scala] (http://twitter.github.com/effectivescala/)
 
 ## 翻訳してるよリスト
 
-？？
+* [Effective Scala] (http://twitter.github.com/effectivescala/)
+  * https://github.com/okapies/effectivescala/
+  * http://okapies.github.com/effectivescala/index-ja.html
 
 ## 既に翻訳あるよ
 

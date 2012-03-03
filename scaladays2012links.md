@@ -156,7 +156,8 @@
 * https://github.com/pk11/
 
 #### Fast Concatenation for Immutable Vectors
-*
+* http://skillsmatter.com/expert/scala/phil-bagwell
+* http://lampwww.epfl.ch/papers/idealhashtrees.pdf
 
 #### Testing Actors and FSMs in Akka
 * https://github.com/rkuhn

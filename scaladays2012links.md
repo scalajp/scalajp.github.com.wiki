@@ -1,4 +1,6 @@
 #### SubScript: Extending Scala with the Algebra of Communicating Processes
+* http://code.google.com/p/subscript/
+* [Technical Report](http://code.google.com/p/subscript/downloads/detail?name=SubScript-TR2012.pdf)
 
 #### Lightweight Polytypic Staging: a new approach to Nested Data Parallelism in Scala
 * https://github.com/aslesarenko

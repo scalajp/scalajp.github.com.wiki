@@ -107,8 +107,8 @@
 * https://github.com/jsuereth
 
 #### Building a MUD with Scala and Akka 2.0 Actors
-* 
-
+* https://github.com/kotancode/ScalaMud
+* https://github.com/kotancode
 
 #### Concurrent Programming With Futures, Offers, and Brokers
 * https://github.com/mariusaeriksen

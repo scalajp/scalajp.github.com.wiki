@@ -37,3 +37,4 @@
 * [giter8](http://groups.google.com/group/giter8)  a command line tool to apply templates defined on github
 * [sindi](http://groups.google.com/group/sindi-users)   An IoC Container for Scala
 * [scalanlp](http://groups.google.com/group/scalanlp)  ScalaNLP is a collection of libraries for NLP, Machine Learning, and Statistics. We have a number of subprojects, each with a different focus.
+* [the lift book](http://groups.google.com/group/the-lift-book)

@@ -127,9 +127,8 @@ giter8 にてプロジェクトテンプレートを導入
        .DS_Store
        Thumnail.db
        target/
-       lib_managed/
-       src_managed/
-       project/boot/
+       project/target
+       project/project/target
 
 3. Terminal(コマンドプロンプト)でカレントディレクトリをプロジェクトフォルダに移動
 4. ``sbt`` 実行

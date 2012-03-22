@@ -17,8 +17,8 @@
 ## 翻訳してるよリスト
 
 * [Effective Scala] (http://twitter.github.com/effectivescala/)
-  * https://github.com/okapies/effectivescala/
-  * http://okapies.github.com/effectivescala/index-ja.html
+  * https://github.com/scalajp/effectivescala/
+  * http://scalajp.github.com/effectivescala/index-ja.html
 
 ## 既に翻訳あるよ
 

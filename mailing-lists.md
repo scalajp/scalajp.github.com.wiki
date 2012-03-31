@@ -39,3 +39,4 @@
 * [scalanlp](http://groups.google.com/group/scalanlp)  ScalaNLP is a collection of libraries for NLP, Machine Learning, and Statistics. We have a number of subprojects, each with a different focus.
 * [the lift book](http://groups.google.com/group/the-lift-book)
 * [http4s](https://groups.google.com/forum/?fromgroups#!forum/http4s)
+* [scalala](http://groups.google.com/group/scalala)

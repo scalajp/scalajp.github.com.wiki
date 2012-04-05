@@ -1,0 +1,145 @@
+Scala 開発環境構築手順 (IntelliJ IDEA + Scala Plugin + Typesafe Stack)
+======================================================================
+
+前提条件
+-------------------------------------------------
+
+* JDKがinstall済みであること
+* java コマンドに環境変数Pathが通っていること
+
+
+Typesafe Stack インストール
+-------------------------------------------------
+
+http://typesafe.com/stack
+
+### Mac
+
+MacPorts だとバージョンが古いので homebrew を使用
+
+    $ brew install scala sbt maven giter8
+
+### Windows
+
+以下から exe をDLして実行
+
+    http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe 
+
+### Debian/Ubuntu
+
+    $ curl -o 'typesafe.deb' 'http://apt.typesafe.com/repo-deb-build-0002.deb'
+    $ sudo dpkg -i typesafe.deb
+    $ sudo apt-get update
+    $ sudo apt-get install typesafe-stack
+
+### Red Hat/CentOS - Download RPM
+
+    $ curl -o 'typesafe.rpm' 'http://rpm.typesafe.com/typesafe-repo-2.0.0-1.noarch.rpm'
+    $ rpm -ivh typesafe.rpm
+
+### Red Hat/CentOS - Yum
+
+1. `/etc/yum.repos.d/` 直下に以下の内容で `typesafe.repo` ファイルを作成
+
+        [typesafe]
+        name=Typesafe RPM Repository
+        baseurl=http://rpm.typesafe.com/
+        enabled=1
+
+1. 以下のコマンドを実行
+
+        $ yum install typesafe-stack
+
+### 一般
+
+1. 以下のURLから zip を DL して任意の場所に解凍
+
+        http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip
+
+1. `typesafe-stack/bin` に環境変数 `path` を通す
+
+
+IntelliJ IDEA インストール
+-------------------------------------------------
+
+http://www.jetbrains.com/idea/download/index.html
+
+公式からインストーラをDLして実行
+
+
+IntelliJ IDEA に Scala Plugin および SBT Plugin をインストール
+--------------------------------------------------------------
+
+1. メニューの「File」 -> 「Settings」を選択
+1. 「Plugins」 -> 「Browse Repositories」ボタンを押下して
+   「Browse Repositories」ダイアログを開く
+1. 右上の検索フォームに「scala」と入力して検索
+1. 「Scala」と「SBT」を選択し、コンテキストメニューから「Download and Install」を実行
+1. 「OK」を押下のち再び「OK」を押下
+1. 再起動を要求されるので再起動
+
+
+IntelliJ IDEA に JavaSDKのパスを指定
+-------------------------------------------------
+
+1. メニューの「File」->「Other Settings」-> 「Template Project Structure...」 を選択
+1. 「Project Settings」 -> 「Project」 -> 「Project SDK」 の 「New」ボタンを押下
+1. プルダウンから「JSDK」を選択
+1. インストール済みJDKのパスを選択
+1. 「OK」を押下
+
+
+プロジェクトの plugins.sbt に sbt-idea plugin の設定を記述
+----------------------------------------------------------
+
+1. プロジェクトフォルダ/project/plugins.sbt というファイルを作成し、下記の内容を記述
+
+        resolvers += "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
+        
+        addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.0.0")
+
+1. **(Optional)** プロジェクトフォルダ/.gitignore というファイルを作成し、下記の内容を記述
+
+        .DS_Store
+        Thumnail.db
+        target/
+        project/target
+        project/project/target
+
+1. Terminal(コマンドプロンプト)でカレントディレクトリをプロジェクトフォルダに移動
+1. `sbt` 実行
+1. `gen-idea` 実行
+
+
+IntelliJ IDEA でプロジェクトを開く
+-------------------------------------------------
+
+1. メニューの「File」 -> 「Open Project...」を選択
+1. プロジェクトフォルダを選択
+
+
+IntelliJ IDEA の SBT Plugin に sbt のパスを設定
+-------------------------------------------------
+
+1. メニューの「File」 -> 「Settings」を選択
+1. 「SBT」 -> 「SBT Launcher JAR file」でインストール済みの sbt-launch.jar を指定
+    1. brew で sbt をインストールした場合 `/usr/local/Cellar/sbt/0.11.2/libexec/sbt-launch.jar` にインストールされる
+1. 「OK」を押下
+
+
+IntelliJ IDEA に Scala Compiler を指定
+-------------------------------------------------
+
+1. メニューの「File」-> 「Settings」を選択
+1. 「Project Settings」 -> 「Compiler」 -> 「Scala Compiler」を選択
+1. 「Compiler library」に `scala-2.9.1` を指定
+1. 「OK」を押下
+
+
+sbt-idea プラグインの不具合？対応
+-------------------------------------------------
+
+1. メニューの「File」 -> 「Project Structure...」を選択
+1. 「Project Settings」 -> 「Modules」 -> 「default-XXXXXX」 -> 「Dependencies」タブ選択
+1. `org.scala-lang_scala-library_2.9.1` の Scope が 「Test」 になっているのを 「Compile」 に変更
+1. 「OK」を押下

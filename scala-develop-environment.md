@@ -97,7 +97,7 @@ giter8 にてプロジェクトテンプレートを導入
 
 1. Terminal(コマンドプロンプト)でプロジェクトフォルダを作成したいパスに移動
 1. g8コマンドで任意のテンプレートを取得
-   (handsonでは chrislewis/basic-project を使用) 
+   (handson勉強会では chrislewis/basic-project を使用) 
 
         g8 chrislewis/basic-project
 

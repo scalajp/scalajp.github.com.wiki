@@ -11,7 +11,7 @@ Scala 開発環境構築手順 (IntelliJ IDEA + Scala Plugin + Typesafe Stack)
 Typesafe Stack インストール
 -------------------------------------------------
 
-http://typesafe.com/stack
+[http://typesafe.com/stack](http://typesafe.com/stack)
 
 ### Mac
 
@@ -23,19 +23,23 @@ MacPorts だとバージョンが古いので homebrew を使用
 
 以下から exe をDLして実行
 
-    http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe 
+[http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe](http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe)
 
 ### Debian/Ubuntu
 
-    $ curl -o 'typesafe.deb' 'http://apt.typesafe.com/repo-deb-build-0002.deb'
-    $ sudo dpkg -i typesafe.deb
-    $ sudo apt-get update
-    $ sudo apt-get install typesafe-stack
+```bash
+$ curl -o 'typesafe.deb' 'http://apt.typesafe.com/repo-deb-build-0002.deb'
+$ sudo dpkg -i typesafe.deb
+$ sudo apt-get update
+$ sudo apt-get install typesafe-stack
+```
 
 ### Red Hat/CentOS - Download RPM
 
-    $ curl -o 'typesafe.rpm' 'http://rpm.typesafe.com/typesafe-repo-2.0.0-1.noarch.rpm'
-    $ rpm -ivh typesafe.rpm
+```bash
+$ curl -o 'typesafe.rpm' 'http://rpm.typesafe.com/typesafe-repo-2.0.0-1.noarch.rpm'
+$ rpm -ivh typesafe.rpm
+```
 
 ### Red Hat/CentOS - Yum
 
@@ -54,7 +58,7 @@ MacPorts だとバージョンが古いので homebrew を使用
 
 1. 以下のURLから zip を DL して任意の場所に解凍
 
-        http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip
+    [http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip](http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip)
 
 1. `typesafe-stack/bin` に環境変数 `path` を通す
 
@@ -62,7 +66,7 @@ MacPorts だとバージョンが古いので homebrew を使用
 IntelliJ IDEA インストール
 -------------------------------------------------
 
-http://www.jetbrains.com/idea/download/index.html
+[http://www.jetbrains.com/idea/download/index.html](http://www.jetbrains.com/idea/download/index.html)
 
 公式からインストーラをDLして実行
 
@@ -105,9 +109,11 @@ giter8 にてプロジェクトテンプレートを導入
 
 1. プロジェクトフォルダ/project/plugins.sbt というファイルを作成し、下記の内容を記述
 
-        resolvers += "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
+    ```scala
+    resolvers += "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
         
-        addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.0.0")
+    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.0.0")
+    ```
 
 1. **(Optional)** プロジェクトフォルダ/.gitignore というファイルを作成し、下記の内容を記述
 

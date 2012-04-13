@@ -1,4 +1,4 @@
-Scala 開発環境構築手順 (IntelliJ IDEA + Scala Plugin + Typesafe Stack)
+Scala 開発環境構築手順 (IntelliJ IDEA/Eclipse + Scala Plugin + Typesafe Stack)
 ======================================================================
 
 前提条件
@@ -62,6 +62,19 @@ $ rpm -ivh typesafe.rpm
 
 1. `typesafe-stack/bin` に環境変数 `path` を通す
 
+giter8 を用いて プロジェクトのひな形を生成する
+-------------------------------------------------
+
+1. Terminal(コマンドプロンプト)でプロジェクトフォルダを作成したいパスに移動
+1. g8コマンドで任意のテンプレートを取得
+   (handson勉強会では chrislewis/basic-project を使用) 
+
+        g8 chrislewis/basic-project
+
+1. テンプレートに設定されているパラメータを入力
+
+
+# IntelliJ IDEAで利用するための手順
 
 IntelliJ IDEA インストール
 -------------------------------------------------
@@ -92,16 +105,6 @@ IntelliJ IDEA に JavaSDKのパスを指定
 1. インストール済みJDKのパスを選択
 1. 「OK」を押下
 
-giter8 にてプロジェクトテンプレートを導入
--------------------------------------------------
-
-1. Terminal(コマンドプロンプト)でプロジェクトフォルダを作成したいパスに移動
-1. g8コマンドで任意のテンプレートを取得
-   (handson勉強会では chrislewis/basic-project を使用) 
-
-        g8 chrislewis/basic-project
-
-1. テンプレートに設定されているパラメータを入力
 
 
 プロジェクトの plugins.sbt に sbt-idea plugin の設定を記述
@@ -160,3 +163,40 @@ sbt-idea プラグインの不具合？対応
 1. 「Project Settings」 -> 「Modules」 -> 「default-XXXXXX」 -> 「Dependencies」タブ選択
 1. `org.scala-lang_scala-library_2.9.1` の Scope が 「Test」 になっているのを 「Compile」 に変更
 1. 「OK」を押下
+
+# Eclipseに利用するための手順
+
+Eclipse インストール
+-------------------------------------------------
+
+[http://www.eclipse.org/downloads/](http://www.eclipse.org/downloads/)
+
+EclipseのパッケージをDLしてインストールする。
+
+Scala IDE for Eclipse インストール
+-------------------------------------------------
+
+[http://scala-ide.org/](http://scala-ide.org/)
+
+Scala IDE for Eclipse をインストールする。
+
+プロジェクトの plugins.sbt に sbteclipse plugin の設定を記述
+----------------------------------------------------------
+
+1. プロジェクトフォルダ/project/plugins.sbt というファイルを作成し、下記の内容を記述
+
+    ```scala
+    addSbtPlugin("com.typesafe.sbteclipse" % "sbteclipse-plugin" % "2.0.0")
+    ```
+
+1. Terminal(コマンドプロンプト)でカレントディレクトリをプロジェクトフォルダに移動
+1. `sbt` 実行
+1. `eclipse` 実行
+
+Eclipse でプロジェクトを開く
+-------------------------------------------------
+
+1. メニューの「File」 -> 「Import...」を選択
+1. 「General」 > 「Existing Projects into Workspace」を選択
+1. 「Next」をクリック
+1. プロジェクトフォルダを選択

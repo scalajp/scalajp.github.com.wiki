@@ -197,7 +197,7 @@ Scala IDE for Eclipse をインストールする。
 
 `eclipse with-sources=true`
 
-ただし、[このような不具合](http://scala-ide-portfolio.assembla.com/spaces/scala-ide/support/tickets/1000913-show-garbage-japanese-characters-in-scaladoc)が発生する可能性がある。原因は不明。
+ただし、[このような不具合](http://scala-ide-portfolio.assembla.com/spaces/scala-ide/support/tickets/1000913-show-garbage-japanese-characters-in-scaladoc)がScala IDE上で発生する可能性がある。原因は不明。
 
 Eclipse でプロジェクトを開く
 -------------------------------------------------

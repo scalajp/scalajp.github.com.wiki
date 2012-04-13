@@ -198,7 +198,6 @@ Scala IDE for Eclipse をインストールする。
 `eclipse with-sources=true`
 
 ただし、[このようにScaladocの日本語文字列が文字化けする不具合](http://scala-ide-portfolio.assembla.com/spaces/scala-ide/support/tickets/1000913-show-garbage-japanese-characters-in-scaladoc)がScala IDE上で発生する可能性がある。原因は不明。
-また、sbteclipseを利用せずに、[eclipse-scala-tools](https://bitbucket.org/takezoe/eclipse-scala-tools/wiki/Home)を使う方法もあります。
 
 Eclipse でプロジェクトを開く
 -------------------------------------------------
@@ -207,3 +206,5 @@ Eclipse でプロジェクトを開く
 1. 「General」 > 「Existing Projects into Workspace」を選択
 1. 「Next」をクリック
 1. プロジェクトフォルダを選択
+
+sbteclipseを利用せずに、[eclipse-scala-tools](https://bitbucket.org/takezoe/eclipse-scala-tools/wiki/Home)を使う方法もあります。

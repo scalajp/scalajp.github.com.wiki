@@ -4,7 +4,7 @@ ScalaJP Wikiへようこそ！ここは、Scalaに関することなら好き勝
 
 * [メーリングリスト](https://github.com/scalajp/scalajp.github.com/wiki/mailing-lists)
 * [Sandbox](https://github.com/scalajp/scalajp.github.com/wiki/sandbox)
-* [Scala 開発環境構築手順 (IntelliJ IDEA + Scala Plugin + sbt)](https://github.com/scalajp/scalajp.github.com/wiki/scala-develop-environment)
+* [Scala 開発環境構築手順 (IntelliJ IDEA/Eclipse + Scala Plugin + sbt)](https://github.com/scalajp/scalajp.github.com/wiki/scala-develop-environment)
 * [Scalaの落とし穴](https://github.com/scalajp/scalajp.github.com/wiki/scala-pitfalls)
 * [Scala Tips](https://github.com/scalajp/scalajp.github.com/wiki/scala-tips)
 * [翻訳して欲しいドキュメントリスト](https://github.com/scalajp/scalajp.github.com/wiki/translation-request)

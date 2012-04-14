@@ -164,7 +164,7 @@ sbt-idea プラグインの不具合？対応
 1. `org.scala-lang_scala-library_2.9.1` の Scope が 「Test」 になっているのを 「Compile」 に変更
 1. 「OK」を押下
 
-# Eclipseに利用するための手順
+# Eclipseで利用するための手順
 
 Eclipse インストール
 -------------------------------------------------

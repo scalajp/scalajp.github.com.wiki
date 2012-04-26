@@ -45,3 +45,4 @@
 * [@hatenascala](https://twitter.com/hatenascala)
 * [@liftbook](https://twitter.com/liftbook)
 * [@scalastyle](https://twitter.com/scalastyle) https://github.com/scalastyle/scalastyle
+* [@scalatron](https://twitter.com/scalatron) http://scalatron.wordpress.com/ https://github.com/scalatron/scalatron

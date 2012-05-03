@@ -40,3 +40,4 @@
 * [the lift book](http://groups.google.com/group/the-lift-book)
 * [http4s](https://groups.google.com/forum/?fromgroups#!forum/http4s)
 * [scalala](http://groups.google.com/group/scalala)
+* [twitter-cassovary](http://groups.google.com/group/twitter-cassovary) https://github.com/twitter/cassovary

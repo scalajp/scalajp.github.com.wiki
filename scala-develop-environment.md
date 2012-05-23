@@ -1,6 +1,11 @@
 Scala 開発環境構築手順 (IntelliJ IDEA/Eclipse + Scala Plugin + Typesafe Stack)
 ======================================================================
 
+このページについて
+-------------------------------------------------
+* 情報が古くなって、ここに書いてある手順でうまくいかない可能性も0ではないので、その場合は [この scalajp.github.com のissueページ](https://github.com/scalajp/scalajp.github.com/issues) もしくは、[Scalajpのメーリングリスト](https://groups.google.com/forum/?fromgroups#!forum/scala-jp) に報告をお願いします。もしくは、正しい手順が分かる場合は、このwikiを直接編集していただいて構いません。またversionが古くなっている場合も同様です
+* それぞれtypesafe stackなどのversionが、日本語訳のほうが古くなってしまっている可能性もあるので、念のため英語の本家のサイトもご確認ください
+
 前提条件
 -------------------------------------------------
 
@@ -21,9 +26,9 @@ MacPorts だとバージョンが古いので homebrew を使用
 
 ### Windows
 
-以下から exe をDLして実行
+以下のURLのリンク先から exe をDLして実行
 
-[http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe](http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-2.0.exe)
+http://typesafe.com/stack/download#windows
 
 ### Debian/Ubuntu
 
@@ -56,9 +61,9 @@ $ rpm -ivh typesafe.rpm
 
 ### 一般
 
-1. 以下のURLから zip を DL して任意の場所に解凍
+1. 以下のURLのリンク先から zip を DL して任意の場所に解凍
 
-    [http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip](http://downloads.typesafe.com/typesafe-stack/2.0/typesafe-stack-universal-2.0.zip)
+    http://typesafe.com/stack/download#universal
 
 1. `typesafe-stack/bin` に環境変数 `path` を通す
 
@@ -143,7 +148,7 @@ IntelliJ IDEA の SBT Plugin に sbt のパスを設定
 
 1. メニューの「File」 -> 「Settings」を選択
 1. 「SBT」 -> 「SBT Launcher JAR file」でインストール済みの sbt-launch.jar を指定
-    1. brew で sbt をインストールした場合 `/usr/local/Cellar/sbt/0.11.2/libexec/sbt-launch.jar` にインストールされる
+    1. brew で sbt をインストールした場合 `/usr/local/Cellar/sbt/"sbtのversion"/libexec/sbt-launch.jar` にインストールされる
 1. 「OK」を押下
 
 

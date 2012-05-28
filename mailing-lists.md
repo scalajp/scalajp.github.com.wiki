@@ -41,3 +41,4 @@
 * [http4s](https://groups.google.com/forum/?fromgroups#!forum/http4s)
 * [scalala](http://groups.google.com/group/scalala)
 * [twitter-cassovary](http://groups.google.com/group/twitter-cassovary) https://github.com/twitter/cassovary
+* [migration-manager-user](http://groups.google.com/group/migration-manager-user) https://github.com/typesafehub/migration-manager

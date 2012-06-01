@@ -11,7 +11,6 @@ ScalaJP Wikiへようこそ！ここは、Scalaに関することなら好き勝
 * [フォローしておくと良いTwitterアカウント](https://github.com/scalajp/scalajp.github.com/wiki/TwitterAccounts)
 * [ひょっとしたら何かの役に立つかもしれないリンク集](https://github.com/scalajp/scalajp.github.com/wiki/useful-links)
 * [Scala Days 2012非公式リンク集](https://github.com/scalajp/scalajp.github.com/wiki/scaladays2012links)
-* [kmizuにScala Days 2012で聞いて来て欲しいこと (2012/04/10まで募集)](https://github.com/scalajp/scalajp.github.com/wiki/scaladays2012)
 
 ## Wikiのページ一覧
 

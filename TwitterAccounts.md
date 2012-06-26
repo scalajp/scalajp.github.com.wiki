@@ -46,3 +46,4 @@
 * [@liftbook](https://twitter.com/liftbook)
 * [@scalastyle](https://twitter.com/scalastyle) https://github.com/scalastyle/scalastyle
 * [@scalatron](https://twitter.com/scalatron) http://scalatron.wordpress.com/ https://github.com/scalatron/scalatron
+* [@iagoloadgen](https://twitter.com/iagoloadgen) https://github.com/twitter/iago/

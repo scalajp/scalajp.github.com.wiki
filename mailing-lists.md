@@ -42,3 +42,4 @@
 * [scalala](http://groups.google.com/group/scalala)
 * [twitter-cassovary](http://groups.google.com/group/twitter-cassovary) https://github.com/twitter/cassovary
 * [migration-manager-user](http://groups.google.com/group/migration-manager-user) https://github.com/typesafehub/migration-manager
+* [iago](https://groups.google.com/forum/#!forum/iago-users) https://github.com/twitter/iago

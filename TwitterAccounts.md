@@ -3,7 +3,7 @@
 * [@implicit_ly](http://twitter.com/implicit_ly)   Scalaの色々なライブラリについての新しいVersionのRelease情報。http://implicit.ly/ というScalaに関するサイトの更新情報
 * [@ScalaIDE](http://twitter.com/ScalaIDE)      Eclipse の Scala Plugin に関する更新情報
 * [@PlanetScala](http://twitter.com/PlanetScala)   Scalaに関するいろんな情報
-* [@shibuyascala](http://twitter.com/shibuyascala) [渋谷Scala勉強会](http://scala-users.org/shibuya)の公式アカウント
+* [@shibuyascala](http://twitter.com/shibuyascala) [Scala勉強会](http://scala-users.org/shibuya)の公式アカウント
 * [@scalathon](http://twitter.com/scalathon)    2011年7月16日、17日に Scalathon という Hackathon が Philadelphia で開催されたらしい。その公式アカウント。2012年も開催されるのかな？
 * [@typesafe](http://twitter.com/typesafe)     Odersky先生やAkkaの人がつくったScalaを支援する会社
 * [@ScalaAtSo](http://twitter.com/ScalaAtSo)  [Stack Over Flow](http://stackoverflow.com/questions/tagged/scala) というプログラミングに関する質問をするサイトで、Scalaに関連する投稿がされた場合に更新情報流してくれる

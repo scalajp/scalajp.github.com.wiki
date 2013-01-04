@@ -116,7 +116,7 @@
 * https://github.com/twitter/util
 
 #### Building Interactive Command-Line Applications with Tab Completion Parser Combinators
-* https://github.com/harrah/xsbt
+* https://github.com/sbt/sbt
 
 #### Coding with style: The Scalastyle style checker
 * https://github.com/matthewfarwell

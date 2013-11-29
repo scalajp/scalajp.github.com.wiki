@@ -153,7 +153,7 @@ IntelliJ IDEA の SBT Plugin に sbt のパスを設定
 
 1. メニューの「File」 -> 「Settings」を選択
 1. 「SBT」 -> 「SBT Launcher JAR file」でインストール済みの sbt-launch.jar を指定
-    1. brew で sbt をインストールした場合 `/usr/local/Cellar/sbt/"sbtのversion"/libexec/sbt-launch.jar` にインストールされる
+    1. brew で sbt をインストールした場合 `/usr/local/opt/sbt/libexec/sbt-launch.jar` にインストールされる
 1. 「OK」を押下
 
 

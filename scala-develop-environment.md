@@ -123,9 +123,7 @@ IntelliJ IDEA に JavaSDKのパスを指定
 1. プロジェクトフォルダ/project/plugins.sbt というファイルを作成し、下記の内容を記述
 
     ```scala
-    resolvers += "sbt-idea-repo" at "http://mpeltonen.github.com/maven/"
-        
-    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.1.0")
+    addSbtPlugin("com.github.mpeltonen" % "sbt-idea" % "1.6.0")
     ```
 
 1. **(Optional)** プロジェクトフォルダ/.gitignore というファイルを作成し、下記の内容を記述

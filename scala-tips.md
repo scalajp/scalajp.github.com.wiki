@@ -5,3 +5,5 @@
 1. [scala.util.DynamicVariableで動的スコープ変数をエミュレートする](https://github.com/scalajp/scalajp.github.com/wiki/scala-tips-:-DynamicVariable)
 
 2. [sealed修飾子でパターンの漏れを自動検出する](https://github.com/scalajp/scalajp.github.com/wiki/scala-tips-:-sealed)
+
+3. [無名関数＋パターンマッチの略記法](https://github.com/scalajp/scalajp.github.com/wiki/scala-tips-:-anonymous-function)

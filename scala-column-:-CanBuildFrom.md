@@ -46,7 +46,7 @@ def apply(from: List[A]): Builder[B, List[B]]
 
 さて、
 
-``scala
+```scala
 implicit bf: CanBuildFrom[...] 
 ```
 

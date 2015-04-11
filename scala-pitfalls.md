@@ -7,3 +7,4 @@
 1. [protected staticなメンバに要注意](https://github.com/scalajp/scalajp.github.com/wiki/scala-pitfalls-:-protected-static)
 2. [ファイルエンコーディングに注意](https://github.com/scalajp/scalajp.github.com/wiki/scala-pitfalls-:-file-encoding)
 3. [メソッド定義の=に要注意](https://github.com/scalajp/scalajp.github.com/wiki/scala-pitfalls-:-method-equal)
+4. [メソッド != オブジェクト](https://github.com/scalajp/scalajp.github.com/wiki/scala-pitfalls-:-method-neq-equality)

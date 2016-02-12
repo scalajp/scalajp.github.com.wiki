@@ -88,10 +88,10 @@ res0: List[Int] = List(2)
 List[+A]#mapのシグニチャは
 
 ```scala
-def map[B, That] (f: (A) ⇒ B)(implicit bf: CanBuildFrom[List[A], B, That]): That
+def map[B, That] (f: A ⇒ B)(implicit bf: CanBuildFrom[List[A], B, That]): That
 ```
 
-で、A = List[Int]、 B = Int が確定しているため、
+で、A = Int、 B = Int が確定しているため、
 
 ```scala
 List(1).map{x => x * 2}
